@@ -1,0 +1,23 @@
+{
+  "name": "sta-coding-challenge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Senior Test Analyst coding challenge: TfL Journey Planner UI + OpenLibrary API tests using Playwright + Cucumber (TypeScript).",
+  "scripts": {
+    "test": "npm run test:ui && npm run test:api",
+    "test:ui": "cucumber-js --config cucumber.js --tags \"not @api\"",
+    "test:api": "cucumber-js --config cucumber.js --tags \"@api\"",
+    "format": "prettier -w \"src/**/*.ts\" \"src/**/*.feature\" \"README.md\"",
+    "lint": "eslint \"src/**/*.ts\" --max-warnings=0"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.4.0",
+    "@playwright/test": "^1.41.2",
+    "@types/node": "^20.11.30",
+    "axios": "^1.6.8",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
